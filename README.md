@@ -1,4 +1,4 @@
-# 🛡️ ESP32-CYD Wi-Fi Analyzer MCP
+# ESP32-CYD Wi-Fi Analyzer MCP
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🌟 Özellikler
+## Özellikler
 
 * **Uçtan Uca Yapay Zeka Entegrasyonu:** Model Context Protocol (MCP) üzerinden Claude Desktop veya uyumlu herhangi bir LLM istemcisiyle çift yönlü haberleşme.
 * **Akıllı Tehdit Analizi:** Şifresiz (OPEN) ağlar, zayıf şifrelenmiş (WEP) erişim noktaları ve sahte/kopya ağlar (Evil Twin / Rogue AP) tespiti.
@@ -19,7 +19,7 @@
 
 ---
 
-## 🏗️ Sistem Mimarisi
+## Sistem Mimarisi
 
 ```mermaid
 flowchart LR
@@ -45,7 +45,7 @@ flowchart LR
 
 ---
 
-## 📁 Proje Dizin Yapısı
+## Proje Dizin Yapısı
 
 ```text
 ESP32-CYD-WiFi-Analyzer-MCP/
@@ -64,7 +64,7 @@ ESP32-CYD-WiFi-Analyzer-MCP/
 
 ---
 
-## 🔌 Donanım ve Pinout Yapılandırması (ESP32-2432S028R)
+## Donanım ve Pinout Yapılandırması (ESP32-2432S028R)
 
 | Fonksiyon | GPIO Pini | Açıklama |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ ESP32-CYD-WiFi-Analyzer-MCP/
 
 ---
 
-## 🚀 Kurulum Adımları
+## Kurulum Adımları
 
 ### 1. Adım: ESP32 Firmware Kurulumu
 1. Bilgisayarınıza **[Arduino IDE](https://www.arduino.cc/en/software)** kurun.
@@ -120,7 +120,7 @@ ESP32-CYD-WiFi-Analyzer-MCP/
 
 ---
 
-## 💬 Kullanım ve Örnek Promptlar
+## Kullanım ve Örnek Promptlar
 
 Claude Desktop'ta yeni bir sohbet açın ve doğrudan konuşarak cihazı yönetin:
 
@@ -135,7 +135,7 @@ Claude Desktop'ta yeni bir sohbet açın ve doğrudan konuşarak cihazı yöneti
 
 ---
 
-## 🛠️ Desteklenen LLM Modelleri
+## Desteklenen LLM Modelleri
 
 Bu proje standart **Model Context Protocol (MCP)** kullandığı için aşağıdaki tüm sistemlerle uyumludur:
 * **Claude Desktop (Önerilen):** Claude 3.5 Sonnet / Claude 5 Sonnet (Native MCP istemcisi)
@@ -144,5 +144,5 @@ Bu proje standart **Model Context Protocol (MCP)** kullandığı için aşağıd
 
 ---
 
-## 📄 Lisans
+##  Lisans
 Bu proje **MIT Lisansı** ile lisanslanmıştır. Detaylar için `LICENSE` dosyasına bakabilirsiniz.
